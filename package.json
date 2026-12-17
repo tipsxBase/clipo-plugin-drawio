@@ -1,0 +1,14 @@
+{
+  "name": "clipo-plugin-drawio",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test *.check.mjs"
+  },
+  "dependencies": {
+    "clipo-plugin-sdk": "link:../clipo-plugin-sdk"
+  },
+  "packageManager": "pnpm@9.14.4+sha1.64b6e81e79630419b675c555ef3b65607cfd6315"
+}
